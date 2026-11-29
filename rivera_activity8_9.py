@@ -73,7 +73,7 @@ def main() -> None:
                     
         print("Graph adjacency list:", graph.adj_list)
 
-    finally: #finally block 
+    finally: #finally block s
         print("Execution cleanup complete.")
 
 if __name__ == "__main__":
